@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Contact </title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Archivo+Black:wght@400&display=swap" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+<body class="contact-page">
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-end">
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <h1 class="sitename">Splash</h1>
+      </a>
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">Studio</a></li>
+          <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="#">Dropdown 1</a></li>
+              <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="#">Deep Dropdown 1</a></li>
+                  <li><a href="#">Deep Dropdown 2</a></li>
+                  <li><a href="#">Deep Dropdown 3</a></li>
+                  <li><a href="#">Deep Dropdown 4</a></li>
+                  <li><a href="#">Deep Dropdown 5</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Dropdown 2</a></li>
+              <li><a href="#">Dropdown 3</a></li>
+              <li><a href="#">Dropdown 4</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+      <a class="btn-getstarted" href="contact.html">Start a project</a>
+    </div>
+  </header>
+  <main class="main">
+    <div class="page-title dark-background">
+      <div class="container">
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Contact</li>
+          </ol>
+        </nav>
+        <span class="subtitle">New business</span>
+        <h1>Contact</h1>
+        <p>Send the brief, the launch date and the budget. Marisol or Deacon replies within one working day.</p>
+      </div>
+    </div>
+    <section id="contact" class="contact section">
+      <div class="container section-title" data-aos="fade-up">
+        <span class="subtitle">The brief</span>
+        <h2>Tell us what is launching, and when</h2>
+        <p>Six fields. The budget question is not a trap; it tells us which of the four services to talk about.</p>
+      </div>
+      <div class="container">
+        <div class="row gy-5">
+          <div class="col-lg-7" data-aos="fade-up">
+            <form action="forms/contact.php" method="post" class="php-email-form brief-form">
+              <div class="row gy-4">
+                <div class="col-md-6">
+                  <label for="brief-name">Your name</label>
+                  <input type="text" name="name" id="brief-name" class="form-control" placeholder="Renata Kowalski" autocomplete="name" required="">
+                </div>
+                <div class="col-md-6">
+                  <label for="brief-company">Company or brand</label>
+                  <input type="text" name="company" id="brief-company" class="form-control" placeholder="Halftone Coffee Roasters" autocomplete="organization" required="">
+                </div>
+                <div class="col-md-6">
+                  <label for="brief-email">Email</label>
+                  <input type="email" name="email" id="brief-email" class="form-control" placeholder="you@example.com" autocomplete="email" required="">
+                </div>
+                <div class="col-md-6">
+                  <label for="brief-budget">Budget</label>
+                  <select name="budget" id="brief-budget" class="form-select" required="">
+                    <option value="">Pick a range</option>
+                    <option>Around $18,000 (brand sprint)</option>
+                    <option>$24,000 to $46,000</option>
+                    <option>$46,000 to $85,000</option>
+                    <option>Over $85,000</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="brief-subject">What is launching, and when</label>
+                  <input type="text" name="subject" id="brief-subject" class="form-control" placeholder="A canned cold brew, in stores by March" required="">
+                </div>
+                <div class="col-12">
+                  <label for="brief-message">The brief, in your own words</label>
+                  <textarea name="message" id="brief-message" class="form-control" rows="6" placeholder="Who it is for, what exists already, and what would make this a success a year from now." minlength="20" required=""></textarea>
+                </div>
+                <div class="col-12">
+                  <div class="loading">Loading</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Your brief has been sent. Marisol or Deacon will reply within one working day.</div>
+                  <button type="submit" class="btn-ink">Send the brief <i class="bi bi-arrow-right"></i></button>
+                </div>
+              </div>
+            </form>
+          </div>
+          <div class="col-lg-5" data-aos="fade-left" data-aos-delay="100">
+            <div class="desk-chip">
+              <div class="desk-head">
+                <span class="reg-mark" aria-hidden="true"></span>
+                <span class="desk-kicker">New business desk</span>
+                <strong>Deacon Hale <br>picks up.</strong>
+              </div>
+              <ul>
+                <li>
+                  <span>Call</span>
+                  <a href="tel:+13135550142">(313) 555-0142</a>
+                </li>
+                <li>
+                  <span>New projects</span>
+                  <a href="mailto:work@example.com">work@example.com</a>
+                </li>
+                <li>
+                  <span>Everything else</span>
+                  <a href="mailto:hello@example.com">hello@example.com</a>
+                </li>
+                <li>
+                  <span>Studio</span>
+                  <address>1440 Riopelle Street, 2nd floor <br>Detroit, MI 48207</address>
+                </li>
+                <li>
+                  <span>Hours</span>
+                  <p>Monday to Friday, 9am to 6pm</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="visit" class="visit section light-background">
+      <div class="container section-title" data-aos="fade-up">
+        <span class="subtitle">Visit</span>
+        <h2>Second floor, above the produce stalls</h2>
+        <p>Come on a Saturday if you want to see the press running and the market open underneath it.</p>
+      </div>
+      <div class="container">
+        <div class="row gy-5">
+          <div class="col-lg-7" data-aos="fade-up">
+            <figure class="map-plate">
+              <iframe src="https://www.google.com/maps?q=Eastern%20Market%2C%20Detroit%2C%20MI&amp;output=embed" title="Map of Eastern Market, Detroit" loading="lazy" allowfullscreen="" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              <figcaption>
+                <span>Plate 03</span>
+                <span>1440 Riopelle Street, Detroit, MI 48207</span>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="col-lg-5" data-aos="fade-up" data-aos-delay="100">
+            <h3>Studio hours</h3>
+            <table class="hours">
+              <tbody>
+                <tr>
+                  <th scope="row">Monday to Friday</th>
+                  <td>9am to 6pm</td>
+                </tr>
+                <tr>
+                  <th scope="row">Saturday</th>
+                  <td>10am to 2pm, press open house</td>
+                </tr>
+                <tr>
+                  <th scope="row">Sunday</th>
+                  <td>Closed</td>
+                </tr>
+              </tbody>
+            </table>
+            <h3>Getting in</h3>
+            <ul class="directions">
+              <li><i class="bi bi-square-fill"></i>Ten minutes by car from downtown Detroit, with free parking on Riopelle Street on weekdays.</li>
+              <li><i class="bi bi-square-fill"></i>The door is between two produce wholesalers. Ring the pink buzzer and take the stairs.</li>
+              <li><i class="bi bi-square-fill"></i>Meetings are by appointment. The Saturday open house needs no booking at all.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="next-steps" class="next-steps section">
+      <div class="container section-title" data-aos="fade-up">
+        <span class="subtitle">After you send it</span>
+        <h2>What happens in the first ten days</h2>
+        <p>No pitch deck and no chemistry meeting. Three steps, then a decision that is yours.</p>
+      </div>
+      <div class="container">
+        <ol class="day-track">
+          <li data-aos="fade-up">
+            <span class="day-node" aria-hidden="true"></span>
+            <strong>Day 1</strong>
+            <h3>A real reply</h3>
+            <p>Marisol or Deacon answers by the end of the next working day with a yes, a no, or one good question.</p>
+          </li>
+          <li data-aos="fade-up" data-aos-delay="100">
+            <span class="day-node" aria-hidden="true"></span>
+            <strong>Day 3</strong>
+            <h3>A 30-minute call</h3>
+            <p>We talk about the launch, not about us. You leave knowing which service fits and what it costs.</p>
+          </li>
+          <li data-aos="fade-up" data-aos-delay="200">
+            <span class="day-node" aria-hidden="true"></span>
+            <strong>Day 10</strong>
+            <h3>A one-page proposal</h3>
+            <p>Scope, timeline, price and start date on a single page. Sign it and the brief session gets booked.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+  <footer id="footer" class="footer dark-background">
+    <div class="container">
+      <div class="row gy-5">
+        <div class="col-lg-4">
+          <div class="footer-brand">
+            <a href="index.html" class="logo d-flex align-items-center mb-3">
+              <span class="sitename">Splash</span>
+            </a>
+            <p class="tagline">An independent brand and campaign studio in Detroit’s Eastern Market. One color, used loudly, since 2013.</p>
+            <div class="social-links mt-4">
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="#" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+              <a href="#" aria-label="Behance"><i class="bi bi-behance"></i></a>
+              <a href="#" aria-label="Vimeo"><i class="bi bi-vimeo"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="footer-links-grid">
+            <div class="row">
+              <div class="col-6 col-md-4">
+                <h5>Studio</h5>
+                <ul class="list-unstyled">
+                  <li><a href="work.html">Work</a></li>
+                  <li><a href="services.html">Services</a></li>
+                  <li><a href="about.html">Studio</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+                </ul>
+              </div>
+              <div class="col-6 col-md-4">
+                <h5>Services</h5>
+                <ul class="list-unstyled">
+                  <li><a href="services.html#brand-sprint">Brand sprint</a></li>
+                  <li><a href="service-details.html">Brand identity</a></li>
+                  <li><a href="services.html#launch-campaign">Launch campaign</a></li>
+                  <li><a href="services.html#packaging-print">Packaging and print</a></li>
+                </ul>
+              </div>
+              <div class="col-12 col-md-4">
+                <h5>Visit</h5>
+                <ul class="list-unstyled footer-visit">
+                  <li>1440 Riopelle Street, 2nd floor<br>Detroit, MI 48207</li>
+                  <li>Monday to Friday, 9am to 6pm</li>
+                  <li><a href="tel:+13135550142">(313) 555-0142</a></li>
+                  <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-2">
+          <div class="footer-cta">
+            <h5>Got a launch date?</h5>
+            <a href="contact.html" class="btn btn-outline">Start a project</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="footer-bottom-content">
+              <p class="mb-0">© <span class="sitename">Splash</span>. All rights reserved.</p>
+              <div class="credits"
+                Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> & <a href="https://inboxforms.com">Inbox Forms</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <div id="preloader">
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
